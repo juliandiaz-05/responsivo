@@ -1,0 +1,45 @@
+body{
+  background-color: blueviolet;
+}
+@media(min-width:600px){
+  body{
+    background-color: #bfff01;
+  }
+}
+/* Estilo base (Mobile First: pantallas pequeñas) */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.caja {
+  width: 90%;
+  background-color: lightblue;
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+@media (min-width: 768px) {
+  .caja {
+    width: 60%;
+  
+    background-color: lightgreen;
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 992px) {
+  .caja {
+    width: 40%;
+    background-color: lightcoral;
+    font-size: 1.8rem;
+  }
+}
+@media (min-width: 1200px) {
+  .caja {
+    width: 25%;
+    background-color: lavender;
+    font-size: 2rem;
+  }
+}
